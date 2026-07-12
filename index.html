@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .master div{
+            height: 100px;
+            width: 100px;
+            position: absolute;
+        }
+        .move1{
+            background-color: red;
+            animation: m1 1s infinite;
+        }
+        @keyframes m1{
+            from{
+                background-color:red;
+            }
+            to{
+                background-color: aqua;
+            }
+        }
+        .move2{
+            top: 25px;
+            left:25px;
+            animation: m2 2s infinite;
+            background-color: palevioletred;
+        }
+        @keyframes m2{
+            from{
+                background-color: palevioletred;
+            }
+            to{
+                background-color: peachpuff;
+            }
+        }
+        .move3{
+            background-color: peru;
+            animation: m3 2s infinite;
+            top:50px;
+            left:50px;
+        }
+        @keyframes m3{
+            from{   
+                background-color: peru;
+            }
+            to{
+                background-color: purple;
+            }
+        }
+        .master{
+            position: relative;
+            left:0;
+            top:0;
+            animation:run 5s infinite;
+        }
+        @keyframes run{
+            0%{
+                left:0;
+                top:0;
+            }
+            25%{
+                left:1350px;
+                top:0;
+            }
+            50%{
+                left:1350px;
+                top:550px;
+            }
+            75%{
+                top:550px;
+                left: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="master">
+        <div class="move1"></div>
+        <div class="move2"></div>
+        <div class="move3"></div>
+    </div>
+</body>
+</html>
